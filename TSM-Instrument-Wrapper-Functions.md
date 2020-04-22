@@ -1,8 +1,5 @@
 # Welcome to the mdtesting wiki!
 # TSM Instrument Wrapper Functions
-
-## Wiki
-
 - **Overview & concept of wrappers**
     - Working within TSM constraints
     - Optimization
