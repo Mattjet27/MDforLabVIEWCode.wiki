@@ -1,14 +1,14 @@
 ### Digital
-- **[Clock Generation](VI Reference/Digital/Clock Generation)**
-- **[Configuration](VI Reference/Digital/Configuration)**
-- **[Frequency Measurement](VI Reference/Digital/Frequency Measurement)**
-- **[HRAM](VI Reference/Digital/HRAM)**
-- **[Pattern Actions](VI Reference/Digital/Pattern Actions)**
-- **[Pin Levels and Timing](VI Reference/Digital/Pin Levels and Timing)**
-- **[PPMU](VI Reference/Digital/PPMU)**
-- **[Sequencer Flags and Registers](VI Reference/Digital/Sequencer Flags and Registers)**
-- **[Source and Capture Waveforms](VI Reference/Digital/Source and Capture Waveforms)**
-- **[SSC Digital](VI Reference/Digital/SSC Digital)**
-- **[Static](VI Reference/Digital/Static)**
-- **[SubVIs](VI Reference/Digital/SubVIs)**
-- **[TSM](VI Reference/Digital/TSM)**
+- **[Clock Generation](VI%20Reference/Digital/Clock%20Generation)**
+- **[Configuration](VI%20Reference/Digital/Configuration)**
+- **[Frequency Measurement](VI%20Reference/Digital/Frequency%20Measurement)**
+- **[HRAM](VI%20Reference/Digital/HRAM)**
+- **[Pattern Actions](VI%20Reference/Digital/Pattern%20Actions)**
+- **[Pin Levels and Timing](VI%20Reference/Digital/Pin%20Levels%20and%20Timing)**
+- **[PPMU](VI%20Reference/Digital/PPMU)**
+- **[Sequencer Flags and Registers](VI%20Reference/Digital/Sequencer%20Flags%20and%20Registers)**
+- **[Source and Capture Waveforms](VI%20Reference/Digital/Source%20and%20Capture%20Waveforms)**
+- **[SSC Digital](VI%20Reference/Digital/SSC%20Digital)**
+- **[Static](VI%20Reference/Digital/Static)**
+- **[SubVIs](VI%20Reference/Digital/SubVIs)**
+- **[TSM](VI%20Reference/Digital/TSM)**

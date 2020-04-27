@@ -1,3 +1,3 @@
 ### Static
-- **[SSC Digital Read Static.vi](VI Reference/Static/SSC Digital Read Static.vi)**
-- **[SSC Digital Write Static.vi](VI Reference/Static/SSC Digital Write Static.vi)**
+- **[SSC Digital Read Static.vi](VI%20Reference/Static/SSC%20Digital%20Read%20Static.vi)**
+- **[SSC Digital Write Static.vi](VI%20Reference/Static/SSC%20Digital%20Write%20Static.vi)**
