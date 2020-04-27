@@ -10,7 +10,7 @@
     - [FPGA](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide#FPGA)
     - [RELAY](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide#RELAY)
     - [SCOPE](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide#SCOPE)
-- **[VI Reference](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference)**
+- **[VI Reference](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference/VI-Reference)**
     - [DAQmx](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#DAQmx)
     - [DCPower](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#DCPower)
     - [Digital](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#Digital)
