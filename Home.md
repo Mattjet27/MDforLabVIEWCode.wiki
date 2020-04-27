@@ -7,7 +7,7 @@ This is where you will find all the documentation on the TSM Instrument Wrapper 
 Please refer to the README.md and LICENSE files regarding the expected use for these libraries. For detailed information on specifically how to use these functions, refer to the documentation provided in this wiki. 
 
 ## Topics
-- **[Concept Overview](https://github.com/Mattjet27/mdtesting/wiki/Concept-Overview)**
+- **[Concept Overview](Concept-Overview)**
 - **[Getting Started](https://github.com/Mattjet27/mdtesting/wiki/Getting-Started)**
 - **[Programming Guide](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide)**
     - [DAQmx](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide#DAQmx)
