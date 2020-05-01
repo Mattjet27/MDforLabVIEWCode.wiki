@@ -1,9 +1,9 @@
 ## **SSC DCPower Get Power Line Frequencies.vi**
 ### Connector Pane:
-![alt text](/docs/images/SSC%20DCPower%20Get%20Power%20Line%20Frequencies.vic.png "SSC DCPower Get Power Line Frequencies.vi connector pane")
+![alt text](../images/SSC%20DCPower%20Get%20Power%20Line%20Frequencies.vic.png "SSC DCPower Get Power Line Frequencies.vi connector pane")
 
 ### VI Description:
 This VI gets the configured power line frequency for the sessions.
 
 ### Block Diagram:
-![alt text](/docs/images/SSC%20DCPower%20Get%20Power%20Line%20Frequencies.vid.png "SSC DCPower Get Power Line Frequencies.vi block diagram")
+![alt text](../images/SSC%20DCPower%20Get%20Power%20Line%20Frequencies.vid.png "SSC DCPower Get Power Line Frequencies.vi block diagram")

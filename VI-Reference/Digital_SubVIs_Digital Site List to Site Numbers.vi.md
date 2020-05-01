@@ -1,9 +1,9 @@
 ## **Digital Site List to Site Numbers.vi**
 ### Connector Pane:
-![alt text](/docs/images/Digital%20Site%20List%20to%20Site%20Numbers.vic.png "Digital Site List to Site Numbers.vi connector pane")
+![alt text](../images/Digital%20Site%20List%20to%20Site%20Numbers.vic.png "Digital Site List to Site Numbers.vi connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](/docs/images/Digital%20Site%20List%20to%20Site%20Numbers.vid.png "Digital Site List to Site Numbers.vi block diagram")
+![alt text](../images/Digital%20Site%20List%20to%20Site%20Numbers.vid.png "Digital Site List to Site Numbers.vi block diagram")

@@ -1,9 +1,9 @@
 ## **SSC Digital Wait Until Done.vi**
 ### Connector Pane:
-![alt text](/docs/images/SSC%20Digital%20Wait%20Until%20Done.vic.png "SSC Digital Wait Until Done.vi connector pane")
+![alt text](../images/SSC%20Digital%20Wait%20Until%20Done.vic.png "SSC Digital Wait Until Done.vi connector pane")
 
 ### VI Description:
 Waits until the pattern burst has completed or the timeout has expired on the specified pin(s) or pin group(s).
 
 ### Block Diagram:
-![alt text](/docs/images/SSC%20Digital%20Wait%20Until%20Done.vid.png "SSC Digital Wait Until Done.vi block diagram")
+![alt text](../images/SSC%20Digital%20Wait%20Until%20Done.vid.png "SSC Digital Wait Until Done.vi block diagram")
