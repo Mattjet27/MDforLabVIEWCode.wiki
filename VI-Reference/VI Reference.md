@@ -1,12 +1,12 @@
 ### VI Reference
-- **[TSM Session Command.ctl](VI%20Reference/VI%20Reference/TSM%20Session%20Command.ctl)**
-- **[TSM Session Init and Cleanup.vi](VI%20Reference/VI%20Reference/TSM%20Session%20Init%20and%20Cleanup.vi)**
-- **[DAQmx](VI%20Reference/VI%20Reference/DAQmx)**
-- **[DCPower](VI%20Reference/VI%20Reference/DCPower)**
-- **[Digital](VI%20Reference/VI%20Reference/Digital)**
-- **[DMM](VI%20Reference/VI%20Reference/DMM)**
-- **[Fgen](VI%20Reference/VI%20Reference/Fgen)**
-- **[Relay](VI%20Reference/VI%20Reference/Relay)**
-- **[Scope](VI%20Reference/VI%20Reference/Scope)**
-- **[Sync](VI%20Reference/VI%20Reference/Sync)**
-- **[TSM Pin Abstraction](VI%20Reference/VI%20Reference/TSM%20Pin%20Abstraction)**
+- **[TSM Session Command.ctl](VI Reference_TSM Session Command.ctl)**
+- **[TSM Session Init and Cleanup.vi](VI Reference_TSM Session Init and Cleanup.vi)**
+- **[DAQmx](VI Reference_DAQmx)**
+- **[DCPower](VI Reference_DCPower)**
+- **[Digital](VI Reference_Digital)**
+- **[DMM](VI Reference_DMM)**
+- **[Fgen](VI Reference_Fgen)**
+- **[Relay](VI Reference_Relay)**
+- **[Scope](VI Reference_Scope)**
+- **[Sync](VI Reference_Sync)**
+- **[TSM Pin Abstraction](VI Reference_TSM Pin Abstraction)**
