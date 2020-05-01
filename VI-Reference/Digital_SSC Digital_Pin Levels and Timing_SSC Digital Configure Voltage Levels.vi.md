@@ -1,9 +1,9 @@
 ## **SSC Digital Configure Voltage Levels.vi**
 ### Connector Pane:
-![alt text](../images/SSC%20Digital%20Configure%20Voltage%20Levels.vic.png "SSC Digital Configure Voltage Levels.vi connector pane")
+![alt text](./images/SSC%20Digital%20Configure%20Voltage%20Levels.vic.png "SSC Digital Configure Voltage Levels.vi connector pane")
 
 ### VI Description:
 Configures voltage levels for the specified pin(s) and pin group(s).
 
 ### Block Diagram:
-![alt text](../images/SSC%20Digital%20Configure%20Voltage%20Levels.vid.png "SSC Digital Configure Voltage Levels.vi block diagram")
+![alt text](./images/SSC%20Digital%20Configure%20Voltage%20Levels.vid.png "SSC Digital Configure Voltage Levels.vi block diagram")

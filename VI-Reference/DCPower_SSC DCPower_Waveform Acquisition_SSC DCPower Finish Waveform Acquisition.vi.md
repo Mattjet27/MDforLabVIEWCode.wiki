@@ -1,9 +1,9 @@
 ## **SSC DCPower Finish Waveform Acquisition.vi**
 ### Connector Pane:
-![alt text](../images/SSC%20DCPower%20Finish%20Waveform%20Acquisition.vic.png "SSC DCPower Finish Waveform Acquisition.vi connector pane")
+![alt text](./images/SSC%20DCPower%20Finish%20Waveform%20Acquisition.vic.png "SSC DCPower Finish Waveform Acquisition.vi connector pane")
 
 ### VI Description:
 This VI reconfigures the SMU to the previous settings and outputs the samples captured during waveform acquisition.
 
 ### Block Diagram:
-![alt text](../images/SSC%20DCPower%20Finish%20Waveform%20Acquisition.vid.png "SSC DCPower Finish Waveform Acquisition.vi block diagram")
+![alt text](./images/SSC%20DCPower%20Finish%20Waveform%20Acquisition.vid.png "SSC DCPower Finish Waveform Acquisition.vi block diagram")

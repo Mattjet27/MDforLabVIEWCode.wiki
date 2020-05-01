@@ -1,9 +1,9 @@
 ## **Pass-Fail Boolean to Pass-Fail String.vi**
 ### Connector Pane:
-![alt text](../images/Pass-Fail%20Boolean%20to%20Pass-Fail%20String.vic.png "Pass-Fail Boolean to Pass-Fail String.vi connector pane")
+![alt text](./images/Pass-Fail%20Boolean%20to%20Pass-Fail%20String.vic.png "Pass-Fail Boolean to Pass-Fail String.vi connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](../images/Pass-Fail%20Boolean%20to%20Pass-Fail%20String.vid.png "Pass-Fail Boolean to Pass-Fail String.vi block diagram")
+![alt text](./images/Pass-Fail%20Boolean%20to%20Pass-Fail%20String.vid.png "Pass-Fail Boolean to Pass-Fail String.vi block diagram")

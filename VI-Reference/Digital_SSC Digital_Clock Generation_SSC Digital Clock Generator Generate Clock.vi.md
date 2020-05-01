@@ -1,9 +1,9 @@
 ## **SSC Digital Clock Generator Generate Clock.vi**
 ### Connector Pane:
-![alt text](../images/SSC%20Digital%20Clock%20Generator%20Generate%20Clock.vic.png "SSC Digital Clock Generator Generate Clock.vi connector pane")
+![alt text](./images/SSC%20Digital%20Clock%20Generator%20Generate%20Clock.vic.png "SSC Digital Clock Generator Generate Clock.vi connector pane")
 
 ### VI Description:
 Configures clock generator frequency and initiates clock generation on the device(s) connected to the specified pin(s) and pin group(s).
 
 ### Block Diagram:
-![alt text](../images/SSC%20Digital%20Clock%20Generator%20Generate%20Clock.vid.png "SSC Digital Clock Generator Generate Clock.vi block diagram")
+![alt text](./images/SSC%20Digital%20Clock%20Generator%20Generate%20Clock.vid.png "SSC Digital Clock Generator Generate Clock.vi block diagram")
