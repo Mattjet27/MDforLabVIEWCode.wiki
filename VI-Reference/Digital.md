@@ -1,14 +1,14 @@
 ### Digital
-- **[Clock Generation](Digital_Clock Generation)**
-- **[Configuration](Digital_Configuration)**
-- **[Frequency Measurement](Digital_Frequency Measurement)**
-- **[HRAM](Digital_HRAM)**
-- **[Pattern Actions](Digital_Pattern Actions)**
-- **[Pin Levels and Timing](Digital_Pin Levels and Timing)**
-- **[PPMU](Digital_PPMU)**
-- **[Sequencer Flags and Registers](Digital_Sequencer Flags and Registers)**
-- **[Source and Capture Waveforms](Digital_Source and Capture Waveforms)**
-- **[SSC Digital](Digital_SSC Digital)**
-- **[Static](Digital_Static)**
-- **[SubVIs](Digital_SubVIs)**
-- **[TSM](Digital_TSM)**
+- **[Clock Generation](../Digital_Clock Generation)**
+- **[Configuration](../Digital_Configuration)**
+- **[Frequency Measurement](../Digital_Frequency Measurement)**
+- **[HRAM](../Digital_HRAM)**
+- **[Pattern Actions](../Digital_Pattern Actions)**
+- **[Pin Levels and Timing](../Digital_Pin Levels and Timing)**
+- **[PPMU](../Digital_PPMU)**
+- **[Sequencer Flags and Registers](../Digital_Sequencer Flags and Registers)**
+- **[Source and Capture Waveforms](../Digital_Source and Capture Waveforms)**
+- **[SSC Digital](../Digital_SSC Digital)**
+- **[Static](../Digital_Static)**
+- **[SubVIs](../Digital_SubVIs)**
+- **[TSM](../Digital_TSM)**

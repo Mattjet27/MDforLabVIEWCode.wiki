@@ -1,16 +1,16 @@
 ### Digital_SubVIs
-- **[Digital 1D Location Array in a Cluster.ctl](Digital_SubVIs_Digital 1D Location Array in a Cluster.ctl)**
-- **[Digital 2D Location Array in a Cluster.ctl](Digital_SubVIs_Digital 2D Location Array in a Cluster.ctl)**
-- **[Digital 2D Location.ctl](Digital_SubVIs_Digital 2D Location.ctl)**
-- **[Digital Apply LUT.vim](Digital_SubVIs_Digital Apply LUT.vim)**
-- **[Digital Arrange Channels Per-Site.vi](Digital_SubVIs_Digital Arrange Channels Per-Site.vi)**
-- **[Digital Channel List to Pins.vi](Digital_SubVIs_Digital Channel List to Pins.vi)**
-- **[Digital Site List to Site Numbers.vi](Digital_SubVIs_Digital Site List to Site Numbers.vi)**
-- **[Pass-Fail Boolean to Pass-Fail String.vi](Digital_SubVIs_Pass-Fail Boolean to Pass-Fail String.vi)**
-- **[Pin State to String.vi](Digital_SubVIs_Pin State to String.vi)**
-- **[SSC Digital Calculate Per-Instrument Per-Site to Per-Site LUT.vi](Digital_SubVIs_SSC Digital Calculate Per-Instrument Per-Site to Per-Site LUT.vi)**
-- **[SSC Digital Calculate Per-Instrument to Per-Site LUT.vi](Digital_SubVIs_SSC Digital Calculate Per-Instrument to Per-Site LUT.vi)**
-- **[SSC Digital Calculate Per-Instrument to Per-Site Per-Pin LUT.vi](Digital_SubVIs_SSC Digital Calculate Per-Instrument to Per-Site Per-Pin LUT.vi)**
-- **[SSC Digital Calculate Per-Site Per-Pin to Per-Instrument LUT.vi](Digital_SubVIs_SSC Digital Calculate Per-Site Per-Pin to Per-Instrument LUT.vi)**
-- **[SSC Digital Calculate Per-Site to Per-Instrument LUT.vi](Digital_SubVIs_SSC Digital Calculate Per-Site to Per-Instrument LUT.vi)**
-- **[Trim Whitespace [Inlined].vi](Digital_SubVIs_Trim Whitespace [Inlined].vi)**
+- **[Digital 1D Location Array in a Cluster.ctl](../Digital_SubVIs_Digital 1D Location Array in a Cluster.ctl)**
+- **[Digital 2D Location Array in a Cluster.ctl](../Digital_SubVIs_Digital 2D Location Array in a Cluster.ctl)**
+- **[Digital 2D Location.ctl](../Digital_SubVIs_Digital 2D Location.ctl)**
+- **[Digital Apply LUT.vim](../Digital_SubVIs_Digital Apply LUT.vim)**
+- **[Digital Arrange Channels Per-Site.vi](../Digital_SubVIs_Digital Arrange Channels Per-Site.vi)**
+- **[Digital Channel List to Pins.vi](../Digital_SubVIs_Digital Channel List to Pins.vi)**
+- **[Digital Site List to Site Numbers.vi](../Digital_SubVIs_Digital Site List to Site Numbers.vi)**
+- **[Pass-Fail Boolean to Pass-Fail String.vi](../Digital_SubVIs_Pass-Fail Boolean to Pass-Fail String.vi)**
+- **[Pin State to String.vi](../Digital_SubVIs_Pin State to String.vi)**
+- **[SSC Digital Calculate Per-Instrument Per-Site to Per-Site LUT.vi](../Digital_SubVIs_SSC Digital Calculate Per-Instrument Per-Site to Per-Site LUT.vi)**
+- **[SSC Digital Calculate Per-Instrument to Per-Site LUT.vi](../Digital_SubVIs_SSC Digital Calculate Per-Instrument to Per-Site LUT.vi)**
+- **[SSC Digital Calculate Per-Instrument to Per-Site Per-Pin LUT.vi](../Digital_SubVIs_SSC Digital Calculate Per-Instrument to Per-Site Per-Pin LUT.vi)**
+- **[SSC Digital Calculate Per-Site Per-Pin to Per-Instrument LUT.vi](../Digital_SubVIs_SSC Digital Calculate Per-Site Per-Pin to Per-Instrument LUT.vi)**
+- **[SSC Digital Calculate Per-Site to Per-Instrument LUT.vi](../Digital_SubVIs_SSC Digital Calculate Per-Site to Per-Instrument LUT.vi)**
+- **[Trim Whitespace [Inlined].vi](../Digital_SubVIs_Trim Whitespace [Inlined].vi)**
