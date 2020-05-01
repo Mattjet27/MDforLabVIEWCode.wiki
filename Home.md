@@ -18,11 +18,11 @@ Please refer to the README.md and LICENSE files regarding the expected use for t
     - [RELAY](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide#RELAY)
     - [SCOPE](https://github.com/Mattjet27/mdtesting/wiki/Programming-Guide#SCOPE)
 - **[VI Reference](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference)**
-    - [DAQmx](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#DAQmx)
-    - [DCPower](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#DCPower)
-    - [Digital](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#Digital)
-    - [FGEN](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#FGEN)
-    - [FPGA](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#FPGA)
-    - [RELAY](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#RELAY)
-    - [SCOPE](https://github.com/Mattjet27/mdtesting/wiki/VI-Reference#SCOPE)
+    - [DAQmx](https://github.com/Mattjet27/mdtesting/wiki/DAQmx)
+    - [DCPower](https://github.com/Mattjet27/mdtesting/wiki/DCPower)
+    - [Digital](https://github.com/Mattjet27/mdtesting/wiki/Digital)
+    - [FGEN](https://github.com/Mattjet27/mdtesting/wiki/FGEN)
+    - [FPGA](https://github.com/Mattjet27/mdtesting/wiki/FPGA)
+    - [RELAY](https://github.com/Mattjet27/mdtesting/wiki/RELAY)
+    - [SCOPE](https://github.com/Mattjet27/mdtesting/wiki/SCOPE)
 - **[Best Practices](https://github.com/Mattjet27/mdtesting/wiki/Best-Practices)**
