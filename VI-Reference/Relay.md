@@ -1,8 +1,8 @@
 ### Relay
-- **[TSM Relay Close Sessions.vi](../Relay_TSM Relay Close Sessions.vi)**
-- **[TSM Relay Configuration Control.vi](../Relay_TSM Relay Configuration Control.vi)**
-- **[TSM Relay Control Per-Site.vi](../Relay_TSM Relay Control Per-Site.vi)**
-- **[TSM Relay Control.vi](../Relay_TSM Relay Control.vi)**
-- **[TSM Relay Initialize Sessions.vi](../Relay_TSM Relay Initialize Sessions.vi)**
-- **[Pin Map](../Relay_Pin Map)**
-- **[SubVIs](../Relay_SubVIs)**
+- **[TSM Relay Close Sessions.vi](/Relay_TSM%20Relay%20Close%20Sessions.vi)**
+- **[TSM Relay Configuration Control.vi](/Relay_TSM%20Relay%20Configuration%20Control.vi)**
+- **[TSM Relay Control Per-Site.vi](/Relay_TSM%20Relay%20Control%20Per-Site.vi)**
+- **[TSM Relay Control.vi](/Relay_TSM%20Relay%20Control.vi)**
+- **[TSM Relay Initialize Sessions.vi](/Relay_TSM%20Relay%20Initialize%20Sessions.vi)**
+- **[Pin Map](/Relay_Pin%20Map)**
+- **[SubVIs](/Relay_SubVIs)**

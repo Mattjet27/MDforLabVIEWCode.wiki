@@ -1,12 +1,12 @@
 ### DCPower_SSC DCPower_Measure
-- **[Single SSC DCPower Configure Settings.vi](../DCPower_SSC%20DCPower_Measure_Single SSC DCPower Configure Settings.vi)**
-- **[Single SSC DCPower Get Aperture Times in Seconds.vi](../DCPower_SSC%20DCPower_Measure_Single SSC DCPower Get Aperture Times in Seconds.vi)**
-- **[SSC DCPower Configure Aperture Time with Abort and Initiate.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Configure Aperture Time with Abort and Initiate.vi)**
-- **[SSC DCPower Configure Aperture Time.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Configure Aperture Time.vi)**
-- **[SSC DCPower Configure Power Line Frequency.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Configure Power Line Frequency.vi)**
-- **[SSC DCPower Configure Sense.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Configure Sense.vi)**
-- **[SSC DCPower Configure Settings Array.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Configure Settings Array.vi)**
-- **[SSC DCPower Debug Global.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Debug Global.vi)**
-- **[SSC DCPower Get Aperture Times in Seconds.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Get Aperture Times in Seconds.vi)**
-- **[SSC DCPower Get Power Line Frequencies.vi](../DCPower_SSC%20DCPower_Measure_SSC DCPower Get Power Line Frequencies.vi)**
-- **[SSC DCPower Measurement Mode.ctl](../DCPower_SSC%20DCPower_Measure_SSC DCPower Measurement Mode.ctl)**
+- **[Single SSC DCPower Configure Settings.vi](/DCPower_SSC%20DCPower_Measure_Single%20SSC%20DCPower%20Configure%20Settings.vi)**
+- **[Single SSC DCPower Get Aperture Times in Seconds.vi](/DCPower_SSC%20DCPower_Measure_Single%20SSC%20DCPower%20Get%20Aperture%20Times%20in%20Seconds.vi)**
+- **[SSC DCPower Configure Aperture Time with Abort and Initiate.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Configure%20Aperture%20Time%20with%20Abort%20and%20Initiate.vi)**
+- **[SSC DCPower Configure Aperture Time.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Configure%20Aperture%20Time.vi)**
+- **[SSC DCPower Configure Power Line Frequency.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Configure%20Power%20Line%20Frequency.vi)**
+- **[SSC DCPower Configure Sense.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Configure%20Sense.vi)**
+- **[SSC DCPower Configure Settings Array.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Configure%20Settings%20Array.vi)**
+- **[SSC DCPower Debug Global.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Debug%20Global.vi)**
+- **[SSC DCPower Get Aperture Times in Seconds.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Get%20Aperture%20Times%20in%20Seconds.vi)**
+- **[SSC DCPower Get Power Line Frequencies.vi](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Get%20Power%20Line%20Frequencies.vi)**
+- **[SSC DCPower Measurement Mode.ctl](/DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Measurement%20Mode.ctl)**

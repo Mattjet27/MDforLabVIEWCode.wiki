@@ -1,6 +1,6 @@
 ## **SSC Digital Apply TDR Offsets.vi**
 ### Connector Pane:
-![alt text](../images/SSC%20Digital%20Apply%20TDR%20Offsets.vic.png "SSC Digital Apply TDR Offsets.vi connector pane")
+![alt text](/images/SSC%20Digital%20Apply%20TDR%20Offsets.vic.png "SSC Digital Apply TDR Offsets.vi connector pane")
 
 ### VI Description:
 Applies the correction for propagation delay offsets to digital pattern instrument(s) connected to the specified pin(s) and pin group(s).
@@ -9,4 +9,4 @@ Use this VI to apply TDR offsets that are stored from a past measurement or are 
 
 
 ### Block Diagram:
-![alt text](../images/SSC%20Digital%20Apply%20TDR%20Offsets.vid.png "SSC Digital Apply TDR Offsets.vi block diagram")
+![alt text](/images/SSC%20Digital%20Apply%20TDR%20Offsets.vid.png "SSC Digital Apply TDR Offsets.vi block diagram")

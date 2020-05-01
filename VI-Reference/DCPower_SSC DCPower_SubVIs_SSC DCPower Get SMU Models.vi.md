@@ -1,6 +1,6 @@
 ## **SSC DCPower Get SMU Models.vi**
 ### Connector Pane:
-![alt text](../images/SSC%20DCPower%20Get%20SMU%20Models.vic.png "SSC DCPower Get SMU Models.vi connector pane")
+![alt text](/images/SSC%20DCPower%20Get%20SMU%20Models.vic.png "SSC DCPower Get SMU Models.vi connector pane")
 
 ### VI Description:
 This VI gets the 4-digit numerical model number for each DCPower Session.
@@ -8,4 +8,4 @@ This VI gets the 4-digit numerical model number for each DCPower Session.
 For exmaple, this will return "4139" for a PXIe-4139 SMU.
 
 ### Block Diagram:
-![alt text](../images/SSC%20DCPower%20Get%20SMU%20Models.vid.png "SSC DCPower Get SMU Models.vi block diagram")
+![alt text](/images/SSC%20DCPower%20Get%20SMU%20Models.vid.png "SSC DCPower Get SMU Models.vi block diagram")

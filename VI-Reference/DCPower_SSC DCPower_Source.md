@@ -1,13 +1,13 @@
 ### DCPower_SSC DCPower_Source
-- **[SSC DCPower Configure Output Connected.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Output Connected.vi)**
-- **[SSC DCPower Configure Output Enabled And Connected.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Output Enabled And Connected.vi)**
-- **[SSC DCPower Configure Output Enabled.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Output Enabled.vi)**
-- **[SSC DCPower Configure Output Function.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Output Function.vi)**
-- **[SSC DCPower Configure Output Resistance Array.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Output Resistance Array.vi)**
-- **[SSC DCPower Configure Output Resistance.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Output Resistance.vi)**
-- **[SSC DCPower Configure Source Delay.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Source Delay.vi)**
-- **[SSC DCPower Configure Source Mode.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Configure Source Mode.vi)**
-- **[SSC DCPower Get Max Current.vi](../DCPower_SSC%20DCPower_Source_SSC DCPower Get Max Current.vi)**
-- **[Constant Current](../DCPower_SSC%20DCPower_Source_Constant Current)**
-- **[Constant Voltage](../DCPower_SSC%20DCPower_Source_Constant Voltage)**
-- **[Source Adapt](../DCPower_SSC%20DCPower_Source_Source Adapt)**
+- **[SSC DCPower Configure Output Connected.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Connected.vi)**
+- **[SSC DCPower Configure Output Enabled And Connected.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Enabled%20And%20Connected.vi)**
+- **[SSC DCPower Configure Output Enabled.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Enabled.vi)**
+- **[SSC DCPower Configure Output Function.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Function.vi)**
+- **[SSC DCPower Configure Output Resistance Array.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Resistance%20Array.vi)**
+- **[SSC DCPower Configure Output Resistance.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Resistance.vi)**
+- **[SSC DCPower Configure Source Delay.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Source%20Delay.vi)**
+- **[SSC DCPower Configure Source Mode.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Source%20Mode.vi)**
+- **[SSC DCPower Get Max Current.vi](/DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Get%20Max%20Current.vi)**
+- **[Constant Current](/DCPower_SSC%20DCPower_Source_Constant%20Current)**
+- **[Constant Voltage](/DCPower_SSC%20DCPower_Source_Constant%20Voltage)**
+- **[Source Adapt](/DCPower_SSC%20DCPower_Source_Source%20Adapt)**

@@ -1,9 +1,9 @@
 ## **TSM SSC Scope Pins to Sessions.vi**
 ### Connector Pane:
-![alt text](../images/TSM%20SSC%20Scope%20Pins%20to%20Sessions.vic.png "TSM SSC Scope Pins to Sessions.vi connector pane")
+![alt text](/images/TSM%20SSC%20Scope%20Pins%20to%20Sessions.vic.png "TSM SSC Scope Pins to Sessions.vi connector pane")
 
 ### VI Description:
 Populates the TSM SSC Scope cluster for the specified pin(s) and pin group(s).
 
 ### Block Diagram:
-![alt text](../images/TSM%20SSC%20Scope%20Pins%20to%20Sessions.vid.png "TSM SSC Scope Pins to Sessions.vi block diagram")
+![alt text](/images/TSM%20SSC%20Scope%20Pins%20to%20Sessions.vid.png "TSM SSC Scope Pins to Sessions.vi block diagram")

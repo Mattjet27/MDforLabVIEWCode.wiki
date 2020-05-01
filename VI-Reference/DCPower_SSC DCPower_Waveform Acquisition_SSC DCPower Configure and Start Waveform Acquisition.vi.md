@@ -1,9 +1,9 @@
 ## **SSC DCPower Configure and Start Waveform Acquisition.vi**
 ### Connector Pane:
-![alt text](../images/SSC%20DCPower%20Configure%20and%20Start%20Waveform%20Acquisition.vic.png "SSC DCPower Configure and Start Waveform Acquisition.vi connector pane")
+![alt text](/images/SSC%20DCPower%20Configure%20and%20Start%20Waveform%20Acquisition.vic.png "SSC DCPower Configure and Start Waveform Acquisition.vi connector pane")
 
 ### VI Description:
 This VI aborts the task, configures the tasks for waveform acquisition, initializes the task and starts the acquisition.
 
 ### Block Diagram:
-![alt text](../images/SSC%20DCPower%20Configure%20and%20Start%20Waveform%20Acquisition.vid.png "SSC DCPower Configure and Start Waveform Acquisition.vi block diagram")
+![alt text](/images/SSC%20DCPower%20Configure%20and%20Start%20Waveform%20Acquisition.vid.png "SSC DCPower Configure and Start Waveform Acquisition.vi block diagram")

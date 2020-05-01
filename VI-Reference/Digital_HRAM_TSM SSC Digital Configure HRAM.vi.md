@@ -1,9 +1,9 @@
 ## **TSM SSC Digital Configure HRAM.vi**
 ### Connector Pane:
-![alt text](../images/TSM%20SSC%20Digital%20Configure%20HRAM.vic.png "TSM SSC Digital Configure HRAM.vi connector pane")
+![alt text](/images/TSM%20SSC%20Digital%20Configure%20HRAM.vic.png "TSM SSC Digital Configure HRAM.vi connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](../images/TSM%20SSC%20Digital%20Configure%20HRAM.vid.png "TSM SSC Digital Configure HRAM.vi block diagram")
+![alt text](/images/TSM%20SSC%20Digital%20Configure%20HRAM.vid.png "TSM SSC Digital Configure HRAM.vi block diagram")

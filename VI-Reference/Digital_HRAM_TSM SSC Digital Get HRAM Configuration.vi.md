@@ -1,9 +1,9 @@
 ## **TSM SSC Digital Get HRAM Configuration.vi**
 ### Connector Pane:
-![alt text](../images/TSM%20SSC%20Digital%20Get%20HRAM%20Configuration.vic.png "TSM SSC Digital Get HRAM Configuration.vi connector pane")
+![alt text](/images/TSM%20SSC%20Digital%20Get%20HRAM%20Configuration.vic.png "TSM SSC Digital Get HRAM Configuration.vi connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](../images/TSM%20SSC%20Digital%20Get%20HRAM%20Configuration.vid.png "TSM SSC Digital Get HRAM Configuration.vi block diagram")
+![alt text](/images/TSM%20SSC%20Digital%20Get%20HRAM%20Configuration.vid.png "TSM SSC Digital Get HRAM Configuration.vi block diagram")
