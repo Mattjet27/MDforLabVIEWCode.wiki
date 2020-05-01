@@ -1,16 +1,16 @@
 ### DCPower_SSC DCPower
-- **[SSC DCPower Configure Measurements.vi](/DCPower_SSC%20DCPower_SSC%20DCPower%20Configure%20Measurements.vi)**
-- **[SSC DCPower Configure Settings.vim](/DCPower_SSC%20DCPower_SSC%20DCPower%20Configure%20Settings.vim)**
-- **[SSC DCPower Force Current Asymmetric Limits.vim](/DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Current%20Asymmetric%20Limits.vim)**
-- **[SSC DCPower Force Current Symmetric Limits.vim](/DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Current%20Symmetric%20Limits.vim)**
-- **[SSC DCPower Force Voltage Asymmetric Limits.vim](/DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Voltage%20Asymmetric%20Limits.vim)**
-- **[SSC DCPower Force Voltage Symmetric Limits.vim](/DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Voltage%20Symmetric%20Limits.vim)**
-- **[SSC DCPower Measure.vi](/DCPower_SSC%20DCPower_SSC%20DCPower%20Measure.vi)**
-- **[SSC DCPower.ctl](/DCPower_SSC%20DCPower_SSC%20DCPower.ctl)**
-- **[Control](/DCPower_SSC%20DCPower_Control)**
-- **[Measure](/DCPower_SSC%20DCPower_Measure)**
-- **[Query](/DCPower_SSC%20DCPower_Query)**
-- **[Source](/DCPower_SSC%20DCPower_Source)**
-- **[SubVIs](/DCPower_SSC%20DCPower_SubVIs)**
-- **[Triggers and Events](/DCPower_SSC%20DCPower_Triggers%20and%20Events)**
-- **[Waveform Acquisition](/DCPower_SSC%20DCPower_Waveform%20Acquisition)**
+- **[SSC DCPower Configure Measurements.vi](../DCPower_SSC%20DCPower_SSC%20DCPower%20Configure%20Measurements.vi)**
+- **[SSC DCPower Configure Settings.vim](../DCPower_SSC%20DCPower_SSC%20DCPower%20Configure%20Settings.vim)**
+- **[SSC DCPower Force Current Asymmetric Limits.vim](../DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Current%20Asymmetric%20Limits.vim)**
+- **[SSC DCPower Force Current Symmetric Limits.vim](../DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Current%20Symmetric%20Limits.vim)**
+- **[SSC DCPower Force Voltage Asymmetric Limits.vim](../DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Voltage%20Asymmetric%20Limits.vim)**
+- **[SSC DCPower Force Voltage Symmetric Limits.vim](../DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Voltage%20Symmetric%20Limits.vim)**
+- **[SSC DCPower Measure.vi](../DCPower_SSC%20DCPower_SSC%20DCPower%20Measure.vi)**
+- **[SSC DCPower.ctl](../DCPower_SSC%20DCPower_SSC%20DCPower.ctl)**
+- **[Control](../DCPower_SSC%20DCPower_Control)**
+- **[Measure](../DCPower_SSC%20DCPower_Measure)**
+- **[Query](../DCPower_SSC%20DCPower_Query)**
+- **[Source](../DCPower_SSC%20DCPower_Source)**
+- **[SubVIs](../DCPower_SSC%20DCPower_SubVIs)**
+- **[Triggers and Events](../DCPower_SSC%20DCPower_Triggers%20and%20Events)**
+- **[Waveform Acquisition](../DCPower_SSC%20DCPower_Waveform%20Acquisition)**

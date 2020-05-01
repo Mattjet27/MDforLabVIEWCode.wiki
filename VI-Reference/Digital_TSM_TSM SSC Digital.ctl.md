@@ -1,9 +1,9 @@
 ## **TSM SSC Digital.ctl**
 ### Connector Pane:
-![alt text](/images/TSM%20SSC%20Digital.ctlc.png "TSM SSC Digital.ctl connector pane")
+![alt text](../images/TSM%20SSC%20Digital.ctlc.png "TSM SSC Digital.ctl connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](/images/TSM%20SSC%20Digital.ctld.png "TSM SSC Digital.ctl block diagram")
+![alt text](../images/TSM%20SSC%20Digital.ctld.png "TSM SSC Digital.ctl block diagram")

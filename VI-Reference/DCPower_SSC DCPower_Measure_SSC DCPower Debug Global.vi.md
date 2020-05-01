@@ -1,9 +1,9 @@
 ## **SSC DCPower Debug Global.vi**
 ### Connector Pane:
-![alt text](/images/SSC%20DCPower%20Debug%20Global.vic.png "SSC DCPower Debug Global.vi connector pane")
+![alt text](../images/SSC%20DCPower%20Debug%20Global.vic.png "SSC DCPower Debug Global.vi connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](/images/SSC%20DCPower%20Debug%20Global.vid.png "SSC DCPower Debug Global.vi block diagram")
+![alt text](../images/SSC%20DCPower%20Debug%20Global.vid.png "SSC DCPower Debug Global.vi block diagram")

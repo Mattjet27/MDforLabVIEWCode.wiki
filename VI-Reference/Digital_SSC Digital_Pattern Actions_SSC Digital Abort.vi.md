@@ -1,9 +1,9 @@
 ## **SSC Digital Abort.vi**
 ### Connector Pane:
-![alt text](/images/SSC%20Digital%20Abort.vic.png "SSC Digital Abort.vi connector pane")
+![alt text](../images/SSC%20Digital%20Abort.vic.png "SSC Digital Abort.vi connector pane")
 
 ### VI Description:
 Stops bursting the pattern on the specified pin(s) or pin group(s).
 
 ### Block Diagram:
-![alt text](/images/SSC%20Digital%20Abort.vid.png "SSC Digital Abort.vi block diagram")
+![alt text](../images/SSC%20Digital%20Abort.vid.png "SSC Digital Abort.vi block diagram")

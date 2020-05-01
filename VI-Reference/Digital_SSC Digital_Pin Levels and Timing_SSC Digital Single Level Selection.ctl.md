@@ -1,9 +1,9 @@
 ## **SSC Digital Single Level Selection.ctl**
 ### Connector Pane:
-![alt text](/images/SSC%20Digital%20Single%20Level%20Selection.ctlc.png "SSC Digital Single Level Selection.ctl connector pane")
+![alt text](../images/SSC%20Digital%20Single%20Level%20Selection.ctlc.png "SSC Digital Single Level Selection.ctl connector pane")
 
 ### VI Description:
 
 
 ### Block Diagram:
-![alt text](/images/SSC%20Digital%20Single%20Level%20Selection.ctld.png "SSC Digital Single Level Selection.ctl block diagram")
+![alt text](../images/SSC%20Digital%20Single%20Level%20Selection.ctld.png "SSC Digital Single Level Selection.ctl block diagram")

@@ -1,16 +1,16 @@
 ### DCPower
-- **[TSM SSC DCPower Configure Measurements.vi](/DCPower_TSM%20SSC%20DCPower%20Configure%20Measurements.vi)**
-- **[TSM SSC DCPower Configure Settings.vim](/DCPower_TSM%20SSC%20DCPower%20Configure%20Settings.vim)**
-- **[TSM SSC DCPower Force Current Asymmetric Limits.vim](/DCPower_TSM%20SSC%20DCPower%20Force%20Current%20Asymmetric%20Limits.vim)**
-- **[TSM SSC DCPower Force Current Symmetric Limits.vim](/DCPower_TSM%20SSC%20DCPower%20Force%20Current%20Symmetric%20Limits.vim)**
-- **[TSM SSC DCPower Force Voltage Asymmetric Limits.vim](/DCPower_TSM%20SSC%20DCPower%20Force%20Voltage%20Asymmetric%20Limits.vim)**
-- **[TSM SSC DCPower Force Voltage Symmetric Limits.vim](/DCPower_TSM%20SSC%20DCPower%20Force%20Voltage%20Symmetric%20Limits.vim)**
-- **[TSM SSC DCPower Measure.vi](/DCPower_TSM%20SSC%20DCPower%20Measure.vi)**
-- **[Control](/DCPower_Control)**
-- **[Query](/DCPower_Query)**
-- **[Source](/DCPower_Source)**
-- **[SSC DCPower](/DCPower_SSC%20DCPower)**
-- **[SubVIs](/DCPower_SubVIs)**
-- **[Triggers and Events](/DCPower_Triggers%20and%20Events)**
-- **[TSM](/DCPower_TSM)**
-- **[Waveform Acquisition](/DCPower_Waveform%20Acquisition)**
+- **[TSM SSC DCPower Configure Measurements.vi](../DCPower_TSM%20SSC%20DCPower%20Configure%20Measurements.vi)**
+- **[TSM SSC DCPower Configure Settings.vim](../DCPower_TSM%20SSC%20DCPower%20Configure%20Settings.vim)**
+- **[TSM SSC DCPower Force Current Asymmetric Limits.vim](../DCPower_TSM%20SSC%20DCPower%20Force%20Current%20Asymmetric%20Limits.vim)**
+- **[TSM SSC DCPower Force Current Symmetric Limits.vim](../DCPower_TSM%20SSC%20DCPower%20Force%20Current%20Symmetric%20Limits.vim)**
+- **[TSM SSC DCPower Force Voltage Asymmetric Limits.vim](../DCPower_TSM%20SSC%20DCPower%20Force%20Voltage%20Asymmetric%20Limits.vim)**
+- **[TSM SSC DCPower Force Voltage Symmetric Limits.vim](../DCPower_TSM%20SSC%20DCPower%20Force%20Voltage%20Symmetric%20Limits.vim)**
+- **[TSM SSC DCPower Measure.vi](../DCPower_TSM%20SSC%20DCPower%20Measure.vi)**
+- **[Control](../DCPower_Control)**
+- **[Query](../DCPower_Query)**
+- **[Source](../DCPower_Source)**
+- **[SSC DCPower](../DCPower_SSC%20DCPower)**
+- **[SubVIs](../DCPower_SubVIs)**
+- **[Triggers and Events](../DCPower_Triggers%20and%20Events)**
+- **[TSM](../DCPower_TSM)**
+- **[Waveform Acquisition](../DCPower_Waveform%20Acquisition)**

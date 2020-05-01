@@ -1,9 +1,9 @@
 ## **SSC DCPower Query In Compliance.vi**
 ### Connector Pane:
-![alt text](/images/SSC%20DCPower%20Query%20In%20Compliance.vic.png "SSC DCPower Query In Compliance.vi connector pane")
+![alt text](../images/SSC%20DCPower%20Query%20In%20Compliance.vic.png "SSC DCPower Query In Compliance.vi connector pane")
 
 ### VI Description:
 Queries the specified output channels to determine if they is operating at the compliance limits.
 
 ### Block Diagram:
-![alt text](/images/SSC%20DCPower%20Query%20In%20Compliance.vid.png "SSC DCPower Query In Compliance.vi block diagram")
+![alt text](../images/SSC%20DCPower%20Query%20In%20Compliance.vid.png "SSC DCPower Query In Compliance.vi block diagram")
