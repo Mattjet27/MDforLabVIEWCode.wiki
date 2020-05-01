@@ -1,4 +1,4 @@
-### DCPower_SSC DCPower_Control
+### DCPower/SSC DCPower/Control
 - **[SSC DCPower Abort.vi](./DCPower_SSC%20DCPower_Control_SSC%20DCPower%20Abort.vi)**
 - **[SSC DCPower Commit.vi](./DCPower_SSC%20DCPower_Control_SSC%20DCPower%20Commit.vi)**
 - **[SSC DCPower Initiate.vi](./DCPower_SSC%20DCPower_Control_SSC%20DCPower%20Initiate.vi)**

@@ -1,4 +1,4 @@
-### Digital_SSC Digital_Pin Levels and Timing
+### Digital/SSC Digital/Pin Levels and Timing
 - **[SSC Digital Apply Levels and Timing.vi](./Digital_SSC%20Digital_Pin%20Levels%20and%20Timing_SSC%20Digital%20Apply%20Levels%20and%20Timing.vi)**
 - **[SSC Digital Apply TDR Offsets.vi](./Digital_SSC%20Digital_Pin%20Levels%20and%20Timing_SSC%20Digital%20Apply%20TDR%20Offsets.vi)**
 - **[SSC Digital Configure Single Level.vi](./Digital_SSC%20Digital_Pin%20Levels%20and%20Timing_SSC%20Digital%20Configure%20Single%20Level.vi)**

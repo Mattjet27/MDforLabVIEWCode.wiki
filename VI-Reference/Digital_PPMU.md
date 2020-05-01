@@ -1,4 +1,4 @@
-### Digital_PPMU
+### Digital/PPMU
 - **[TSM SSC Digital PPMU Configure Aperture Time.vi](./Digital_PPMU_TSM%20SSC%20Digital%20PPMU%20Configure%20Aperture%20Time.vi)**
 - **[TSM SSC Digital PPMU Configure Current Limit Range.vi](./Digital_PPMU_TSM%20SSC%20Digital%20PPMU%20Configure%20Current%20Limit%20Range.vi)**
 - **[TSM SSC Digital PPMU Configure Voltage Limits.vi](./Digital_PPMU_TSM%20SSC%20Digital%20PPMU%20Configure%20Voltage%20Limits.vi)**

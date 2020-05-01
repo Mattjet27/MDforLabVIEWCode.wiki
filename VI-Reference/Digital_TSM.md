@@ -1,4 +1,4 @@
-### Digital_TSM
+### Digital/TSM
 - **[TSM Digital Close Sessions.vi](./Digital_TSM_TSM%20Digital%20Close%20Sessions.vi)**
 - **[TSM Digital Initialize Sessions.vi](./Digital_TSM_TSM%20Digital%20Initialize%20Sessions.vi)**
 - **[TSM SSC Digital 1 Pin To N Sessions.vi](./Digital_TSM_TSM%20SSC%20Digital%201%20Pin%20To%20N%20Sessions.vi)**

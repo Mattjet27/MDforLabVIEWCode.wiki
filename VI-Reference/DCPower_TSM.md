@@ -1,4 +1,4 @@
-### DCPower_TSM
+### DCPower/TSM
 - **[SSC DCPower Filter Pins.vi](./DCPower_TSM_SSC%20DCPower%20Filter%20Pins.vi)**
 - **[SSC DCPower Filter Sites.vi](./DCPower_TSM_SSC%20DCPower%20Filter%20Sites.vi)**
 - **[TSM DCPower Close Sessions.vi](./DCPower_TSM_TSM%20DCPower%20Close%20Sessions.vi)**

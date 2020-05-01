@@ -1,4 +1,4 @@
-### Relay_Pin Map
+### Relay/Pin Map
 - **[TSM Relay Configuration.ctl](./Relay_Pin%20Map_TSM%20Relay%20Configuration.ctl)**
 - **[TSM Relay to Action Map.ctl](./Relay_Pin%20Map_TSM%20Relay%20to%20Action%20Map.ctl)**
 - **[TSM Relay.ctl](./Relay_Pin%20Map_TSM%20Relay.ctl)**

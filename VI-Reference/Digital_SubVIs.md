@@ -1,4 +1,4 @@
-### Digital_SubVIs
+### Digital/SubVIs
 - **[Digital 1D Location Array in a Cluster.ctl](./Digital_SubVIs_Digital%201D%20Location%20Array%20in%20a%20Cluster.ctl)**
 - **[Digital 2D Location Array in a Cluster.ctl](./Digital_SubVIs_Digital%202D%20Location%20Array%20in%20a%20Cluster.ctl)**
 - **[Digital 2D Location.ctl](./Digital_SubVIs_Digital%202D%20Location.ctl)**

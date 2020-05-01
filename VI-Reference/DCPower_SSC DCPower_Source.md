@@ -1,4 +1,4 @@
-### DCPower_SSC DCPower_Source
+### DCPower/SSC DCPower/Source
 - **[SSC DCPower Configure Output Connected.vi](./DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Connected.vi)**
 - **[SSC DCPower Configure Output Enabled And Connected.vi](./DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Enabled%20And%20Connected.vi)**
 - **[SSC DCPower Configure Output Enabled.vi](./DCPower_SSC%20DCPower_Source_SSC%20DCPower%20Configure%20Output%20Enabled.vi)**

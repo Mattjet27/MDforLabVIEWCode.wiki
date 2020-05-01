@@ -1,4 +1,4 @@
-### Digital_SSC Digital_Pattern Actions
+### Digital/SSC Digital/Pattern Actions
 - **[SSC Digital Abort.vi](./Digital_SSC%20Digital_Pattern%20Actions_SSC%20Digital%20Abort.vi)**
 - **[SSC Digital Burst Pattern [Pass Fail].vi](./Digital_SSC%20Digital_Pattern%20Actions_SSC%20Digital%20Burst%20Pattern%20[Pass%20Fail].vi)**
 - **[SSC Digital Burst Pattern.vi](./Digital_SSC%20Digital_Pattern%20Actions_SSC%20Digital%20Burst%20Pattern.vi)**

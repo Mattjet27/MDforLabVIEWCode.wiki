@@ -1,4 +1,4 @@
-### DCPower_SSC DCPower_Measure
+### DCPower/SSC DCPower/Measure
 - **[Single SSC DCPower Configure Settings.vi](./DCPower_SSC%20DCPower_Measure_Single%20SSC%20DCPower%20Configure%20Settings.vi)**
 - **[Single SSC DCPower Get Aperture Times in Seconds.vi](./DCPower_SSC%20DCPower_Measure_Single%20SSC%20DCPower%20Get%20Aperture%20Times%20in%20Seconds.vi)**
 - **[SSC DCPower Configure Aperture Time with Abort and Initiate.vi](./DCPower_SSC%20DCPower_Measure_SSC%20DCPower%20Configure%20Aperture%20Time%20with%20Abort%20and%20Initiate.vi)**

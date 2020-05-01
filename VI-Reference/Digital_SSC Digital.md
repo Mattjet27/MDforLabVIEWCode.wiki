@@ -1,4 +1,4 @@
-### Digital_SSC Digital
+### Digital/SSC Digital
 - **[SSC Digital Filter Sites.vi](./Digital_SSC%20Digital_SSC%20Digital%20Filter%20Sites.vi)**
 - **[SSC Digital.ctl](./Digital_SSC%20Digital_SSC%20Digital.ctl)**
 - **[Clock Generation](./Digital_SSC%20Digital_Clock%20Generation)**

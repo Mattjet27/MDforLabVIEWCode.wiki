@@ -1,4 +1,4 @@
-### DCPower_SSC DCPower
+### DCPower/SSC DCPower
 - **[SSC DCPower Configure Measurements.vi](./DCPower_SSC%20DCPower_SSC%20DCPower%20Configure%20Measurements.vi)**
 - **[SSC DCPower Configure Settings.vim](./DCPower_SSC%20DCPower_SSC%20DCPower%20Configure%20Settings.vim)**
 - **[SSC DCPower Force Current Asymmetric Limits.vim](./DCPower_SSC%20DCPower_SSC%20DCPower%20Force%20Current%20Asymmetric%20Limits.vim)**
